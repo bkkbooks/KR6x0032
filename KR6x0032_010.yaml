@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6x0032/n/v1/juan/10
+seq: 10
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 第十章阿婆耶王之灌頂釋迦族般睹之女名迦旃延剎帝利女為維持血統由閻浮洲來至此處一彼女為般都瓦薩之王妃即位灌頂同棲相伴生十一人之子二即阿婆耶帝須鬱提帝須及第五之阿賽羅維巴達及羅摩尸婆摩達伽羅及摩陀三然彼等之中最年少之摩達伽羅知名質多之女見彼女之人人悉令人魅惑則稱為溫摩質多蕩人之質多四般都瓦薩自己灌頂之年到優婆帝須村此剎帝利已滿三十年之統治五生於世間導師之種姓甘露飯之孫有七人之釋種為羅摩帝須阿㝹羅陀摩訶利提伽烏羅哈那第七之伽摩尼六般都瓦薩之子阿婆耶剎帝利承父王之後統治二十年七提伽烏之賢子為般都瓦薩之近侍賢者伽摩尼與王女質多同棲八同棲而生半持陀王子半持陀由叔父之迫害守護自己住於多瓦利伽曼多羅九
+  hash: sha256:032e0171e4cbd4c5bb4f816e7ba7c0b677f3f538898a0e80f559f8fa34657662
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6x0032_N_010-juan-start, juan_n: '010'}
+  - {type: 其他, offset: 0, content: 第十章　阿婆耶王之灌頂, id: KR6x0032_N_010-mulu-1, level: '1'}
+metadata:
+  title: 島王統史
+  edition:
+    short: 'n'
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/N/N65/N65n0032.xml
+    old_id: N65n0032
+hash: sha256:c8e073b87f610505be8cd8e272dec70662de14d2f798bd47b3abda9b34ff51cc
